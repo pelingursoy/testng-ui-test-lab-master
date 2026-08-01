@@ -1,0 +1,21 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Ecommerce Test Suite" preserve-order="true"> <!-- Ensures tests run in the order they are defined in the XML -->
+    <!-- Shared parameter for both tests -->
+    <parameter name="password" value="TestPassword123"/>
+
+    <test name="Ecommerce Register Test">
+        <parameter name="firstName" value="Kerem"/>
+        <parameter name="lastName" value="Mert"/>
+        <parameter name="telephone" value="15551234567"/>
+        <classes>
+            <class name="_07_XMLConfigurations.eCommerceTest.EcommerceRegisterTest"/>
+        </classes>
+    </test>
+
+    <test name="Ecommerce Login Test">
+        <classes>
+            <class name="_07_XMLConfigurations.eCommerceTest.EcommerceLoginTest"/>
+        </classes>
+    </test>
+</suite>
+
